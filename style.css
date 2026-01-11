@@ -1,0 +1,32 @@
+body {
+  font-family: Montserrat, sans-serif;
+  background: white;
+  color: #1c3189;
+  height: 120vh;
+  margin: -60px;
+  display: line;
+  place-items: center;
+}
+
+.title {
+  margin-bottom: -10px;
+}
+
+.button {
+  background: White;
+  border-radius: 20px;
+  padding: 10px;
+  margin: 10px;
+  font-weight: bold;
+  margin-top: -200px;
+  font-size: 20px;
+}
+
+.div {
+  margin-top: -20px;
+  place-items: center;
+}
+
+#result {
+  color: black;
+}
